@@ -1,5 +1,6 @@
 # YoloV8
-**Data & Labelling**
+### Data & Labelling
+
 <img src="https://github.com/GCU-PET/PET_wiki/assets/112566149/8478e675-c373-4311-9fa2-63d5e5fd260b" width="400px" height="auto" />
 
 We downloaded the dataset from AI HUB.
@@ -16,7 +17,8 @@ This is the result of learning with epoch=100 with the Yolo8n model. The accurac
 
 This is the result of learning with epoch=300 with the Yolo8m model. We confirmed that it looked relatively better than the previous results.
 
-**Predict**
+### Predict
+
 <img src="https://github.com/GCU-PET/PET_wiki/assets/112566149/83edfd9c-f37c-48f0-854a-ee307fc1562b" width="400px" height="auto" />
 
 The prediction using the learned YOLO model can be done on the flask server.
